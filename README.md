@@ -16,7 +16,7 @@ Connect a separate Pages project to `Canary-PrintDesign/koers-engineering`. Sele
 
 Deploy the [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth) to a firm-controlled Cloudflare Worker and create a firm-controlled GitHub App installed on this repository only. Use the Worker's `/callback` as the GitHub App callback. The simple CMS workflow needs repository **Contents** read/write and **Metadata** read. If branch rules require pull requests on the target branch, switch to Sveltia's editorial workflow and grant **Pull requests** read/write before onboarding editors.
 
-Set the app's client ID and secret on the Worker, using a Worker secret for the client secret. Set `ALLOWED_DOMAINS` to match the exact CMS hostname or hostnames approved for sign-in. Set the Pages build variable `KOERS_CMS_AUTH_URL` to the Worker's base HTTPS URL and redeploy. Give each editor GitHub write access to the repository and have them use their own account.
+Set the app's client ID and secret on the Worker, using a Worker secret for the client secret. Set `ALLOWED_DOMAINS` to match the exact CMS hostname or hostnames approved for sign-in. Set the Pages build variable `KOERS_CMS_AUTH_URL` to the Worker's base HTTPS URL and redeploy. Give each editor GitHub write access to the repository and have them use their own account. Until the authenticator URL is configured, the CMS offers access-token sign-in for developer testing.
 
 ## Production
 

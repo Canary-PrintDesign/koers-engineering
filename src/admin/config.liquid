@@ -8,6 +8,9 @@ backend:
   branch: {{ deployment.branch | json }}
   {% if deployment.authUrl %}
   base_url: {{ deployment.authUrl | json }}
+  auth_methods: [oauth]
+  {% else %}
+  auth_methods: [token]
   {% endif %}
 publish_mode: simple
 site_url: {{ deployment.previewUrl | json }}
