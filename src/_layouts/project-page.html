@@ -9,9 +9,9 @@ layout: default.html
     {% endif %}
     <h1 class="project-hero__title">{{ title | escape }}</h1>
     <ul class="project-information">
-      {% if client %}<li>{{ client | escape }}</li>{% endif %}
-      {% if location %}<li>{{ location | escape }}</li>{% endif %}
-      {% if completed %}<li>Completed {{ completed | escape }}</li>{% endif %}
+      {% if client and client != blank %}<li>{{ client | escape }}</li>{% endif %}
+      {% if location and location != blank %}<li>{{ location | escape }}</li>{% endif %}
+      {% if completed and completed != blank %}<li>Completed {{ completed | escape }}</li>{% endif %}
     </ul>
   </div>
 </section>
@@ -32,7 +32,7 @@ layout: default.html
   {% endfor %}
 </div>
 
-{% if cost %}
+{% if cost and cost != blank %}
   <dl class="construction-cost">
     <dt>Construction Cost</dt>
     <dd>{{ cost | escape }}</dd>

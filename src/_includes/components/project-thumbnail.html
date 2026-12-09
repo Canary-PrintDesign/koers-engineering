@@ -9,7 +9,7 @@
   >
     <div class="project-thumbnail {{ classes }}">
       <div class="project-thumbnail__image-wrapper">
-        <img src="/assets/images{{ project.url }}/thumbnail.jpg" alt="{{ project.photo_alt | default: project.title | escape }}">
+        <img src="{{ project.thumbnail | escape }}" alt="{{ project.photo_alt | default: project.title | escape }}">
       </div>
 
       <div class="project-thumbnail__content">

@@ -25,7 +25,7 @@ class: contact
       <div class="contact__address" itemprop="address" itemscope itemtype="//schema.org/PostalAddress">
         <p>
           <span itemprop="streetAddress">
-            {{ contact.address.street | escape }}{% if contact.address.po %} {{ contact.address.po | escape }}{% endif %}
+            {{ contact.address.street | escape }}{% if contact.address.po and contact.address.po != blank %} {{ contact.address.po | escape }}{% endif %}
           </span>
         </p>
         <p>
