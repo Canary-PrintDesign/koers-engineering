@@ -13,5 +13,5 @@ module.exports = {
   siteUrl,
   previewUrl: process.env.KOERS_PREVIEW_URL || process.env.CF_PAGES_URL
     || (production ? siteUrl : 'http://localhost:3000'),
-  authUrl: process.env.KOERS_CMS_AUTH_URL,
+  authUrl: process.env.KOERS_CMS_AUTH_URL?.trim() || undefined,
 };
