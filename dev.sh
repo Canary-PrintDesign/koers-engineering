@@ -11,7 +11,7 @@ cleanup() {
 
 trap cleanup EXIT INT TERM
 
-npm run -s build:jekyll:dev &
+npm run -s build:site -- --watch &
 npm run -s watch:js &
 npm run -s watch:css &
 npm run -s serve

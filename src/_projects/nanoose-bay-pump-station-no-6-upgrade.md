@@ -1,8 +1,11 @@
 ---
+title: "Nanoose Bay Pump Station No 6 Upgrade"
+photo: /assets/images/projects/nanoose-bay-pump-station-no-6-upgrade/main.jpg
+photo_alt: "Nanoose Bay Pump Station No 6 Upgrade"
 location: Nanoose Bay, BC
 client: Regional District of Nanaimo
 cost: $950,000
-completed: 2024
+completed: "2024"
 tags:
   - storm/sewer
 order: 1000

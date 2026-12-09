@@ -1,4 +1,5 @@
 ---
+title: "Planning"
 order: 1
 icon: projects
 ---

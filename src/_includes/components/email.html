@@ -1,6 +1,6 @@
 {% if include.email %}
-<a href="mailto:{{ include.email }}">
-  <span class="icon icon--mail" itemprop="email">{{ include.email }}</span>
+<a href="mailto:{{ include.email | escape }}">
+  <span class="icon icon--mail" itemprop="email">{{ include.email | escape }}</span>
 </a>
 <br>
 <a href="https://www.linkedin.com/company/koers-associates-engineering-ltd">

@@ -1,5 +1,5 @@
 {% capture tags %}
-  {% for project in site.projects %}
+  {% for project in collections.projects %}
     {% for tag in project.tags %}
       {{ tag | strip }}
     {% endfor %}

@@ -1,7 +1,10 @@
 ---
+title: "Hemsworth Road Trailway"
+photo: /assets/images/projects/hemsworth-road-trailway/main.jpg
+photo_alt: "Hemsworth Road Trailway"
 location: Qualicum Beach, BC
 client: Town of Qualicum Beach
-completed: 2018
+completed: "2018"
 cost: $350,000
 tags:
   - storm/sewer

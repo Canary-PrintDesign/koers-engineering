@@ -1,8 +1,11 @@
 ---
+title: "Cumberland Water Treatment Plant And Reservoir"
+photo: /assets/images/projects/cumberland-water-treatment-plant-and-reservoir/main.jpg
+photo_alt: "Cumberland Water Treatment Plant And Reservoir"
 location: Cumberland, BC
 client: Village of Cumberland
 cost: $4,700,000
-completed: 2019
+completed: "2019"
 tags:
   - water
 order: 1000

@@ -1,4 +1,7 @@
 ---
+title: "Fairwinds Community Resort"
+photo: /assets/images/projects/fairwinds-community-resort/main.jpg
+photo_alt: "Fairwinds Community Resort"
 location: Parksville, BC
 client: Fairwinds Resort
 cost: N/A

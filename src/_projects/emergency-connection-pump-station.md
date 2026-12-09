@@ -1,8 +1,11 @@
 ---
+title: "Emergency Connection Pump Station"
+photo: /assets/images/projects/emergency-connection-pump-station/thumbnail.jpg
+photo_alt: "Emergency Connection Pump Station"
 location: Nanaimo, BC
 client: City of Nanaimo
 cost: $3,300,000
-completed: 2020
+completed: "2020"
 tags:
   - water
 order: 1000

@@ -1,4 +1,5 @@
 ---
+title: "Detailed Design"
 order: 2
 icon: planning
 ---

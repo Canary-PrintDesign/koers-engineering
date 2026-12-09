@@ -1,3 +1,3 @@
-<a href="tel:{{ include.item.value }}">
-  <span class="icon icon--contact" itemprop="telephone">{{ include.item.display | replace: ' ', '&nbsp;' | replace: '-', '&#8209;' }}</span>
+<a href="tel:{{ include.item.value | escape }}">
+  <span class="icon icon--contact" itemprop="telephone">{{ include.item.display | escape | replace: ' ', '&nbsp;' | replace: '-', '&#8209;' }}</span>
 </a>

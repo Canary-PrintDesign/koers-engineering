@@ -16,12 +16,12 @@ class: services
 
 <section class="services feature">
   <div class="feature__wrapper">
-    {% assign sorted_services = site.services | sort: 'order' %}
+    {% assign sorted_services = collections.services | sort: 'data.order' %}
     {% for service in sorted_services %}
       <div class="service">
-        <h1 class="service__title">{{ service.title | escape }}</h1>
+        <h1 class="service__title">{{ service.data.title | escape }}</h1>
 
-          {% include components/collapsible-list.html content=service.content %}
+          {% include components/collapsible-list.html content=service.templateContent %}
 
       </div>
     {% endfor %}

@@ -1,0 +1,113 @@
+---
+permalink: /admin/config.yml
+eleventyExcludeFromCollections: true
+---
+backend:
+  name: github
+  repo: Canary-PrintDesign/koers-engineering
+  branch: {{ deployment.branch | json }}
+  {% if deployment.authUrl %}
+  base_url: {{ deployment.authUrl | json }}
+  {% endif %}
+publish_mode: simple
+site_url: {{ deployment.previewUrl | json }}
+display_url: {{ deployment.previewUrl | json }}
+{% raw %}
+media_folder: src/assets/images
+public_folder: /assets/images
+app_title: Koers Engineering
+logo_url: /assets/icons/Koers.svg
+collections:
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: src/_projects
+    create: true
+    delete: false
+    duplicate: false
+    format: yaml-frontmatter
+    extension: md
+    slug: '{{slug}}'
+    preview_path: 'projects/{{slug}}/'
+    identifier_field: title
+    thumbnail: photo
+    fields:
+      - { name: title, label: Title, widget: string }
+      - name: tags
+        label: Categories
+        widget: select
+        multiple: true
+        min: 1
+        options:
+          - { label: Storm / Sewer, value: storm/sewer }
+          - { label: Water, value: water }
+          - { label: Transportation, value: transportation }
+          - { label: Land Development, value: land-development }
+      - &photo { name: photo, label: Photo, widget: image }
+      - &photo_alt { name: photo_alt, label: Photo alt text, widget: string, hint: Describe what is visible in the photo. }
+      - { name: body, label: Description, widget: markdown }
+      - { name: client, label: Client, widget: string, required: false }
+      - { name: location, label: Location, widget: string, required: false }
+      - { name: completed, label: Completion year or range, widget: string, required: false }
+      - { name: cost, label: Construction cost, widget: string, required: false }
+      - { name: order, label: Display priority, widget: number, value_type: int, default: 1001, required: false, hint: Higher values appear first on the Projects page. }
+  - name: pages
+    label: Pages
+    files:
+      - name: about
+        label: About
+        file: src/_data/about.json
+        format: json
+        preview_path: about/
+        fields:
+          - { name: hero_heading, label: Main heading, widget: string }
+          - { name: history_heading, label: History heading, widget: string }
+          - { name: history, label: Company history, widget: markdown }
+          - name: profiles
+            label: Leadership profiles
+            widget: list
+            summary: '{{fields.name}}'
+            allow_add: false
+            allow_remove: false
+            allow_duplicate: false
+            allow_reorder: false
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: Role, widget: string }
+              - { name: bio, label: Biography, widget: markdown }
+              - *photo
+              - *photo_alt
+          - name: team
+            label: Team section
+            widget: object
+            fields:
+              - { name: heading, label: Heading, widget: string }
+              - { name: bio, label: Team description, widget: markdown }
+              - *photo
+              - *photo_alt
+      - name: contact
+        label: Contact
+        file: src/_data/contact.yml
+        format: yaml
+        preview_path: contact/
+        fields:
+          - { name: heading, label: Page heading, widget: string }
+          - { name: intro, label: Introductory copy, widget: text }
+          - { name: email, label: Email, widget: string, pattern: ['^[^@\s]+@[^@\s]+\.[^@\s]+$', Enter a valid email address.] }
+          - name: phone
+            label: Phone
+            widget: object
+            fields:
+              - { name: display, label: Displayed number, widget: string }
+              - { name: value, label: Dialling number, widget: string, pattern: ['^\+[1-9][0-9]{7,14}$', Include the country code and digits only after the plus sign.] }
+          - name: address
+            label: Office address
+            widget: object
+            fields:
+              - { name: street, label: Street address, widget: string }
+              - { name: po, label: Post office box, widget: string, required: false }
+              - { name: city, label: City, widget: string }
+              - { name: state, label: Province, widget: string }
+              - { name: country, label: Country, widget: string }
+              - { name: zip, label: Postal code, widget: string }
+{% endraw %}

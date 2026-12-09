@@ -1,8 +1,11 @@
 ---
+title: "Dry Creek Flood Improvements"
+photo: /assets/images/projects/dry-creek-flood-improvements/main.jpg
+photo_alt: "Dry Creek Flood Improvements"
 location: Port Alberni, BC
 client: City of Port Alberni
 cost: $2,100,000
-completed: 2015
+completed: "2015"
 tags:
   - storm/sewer
 order: 1000

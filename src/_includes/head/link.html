@@ -1,6 +1,5 @@
 <link rel="stylesheet" href="/assets/css/main.css">
-
 <link rel="author" href="/humans.txt">
-{% if site.logo %}<link rel="logo" type="image/svg" href="{{ site.logo}}">{% endif %}
-{% capture feed_meta %}{% feed_meta %}{% endcapture %}
-{{ feed_meta | replace: ' />', '>' }}
+<link rel="canonical" href="{{ deployment.siteUrl }}{{ page.url }}">
+<link rel="alternate" type="application/atom+xml" href="{{ deployment.siteUrl }}/feed.xml" title="{{ site.title | escape }}">
+{% unless deployment.production %}<meta name="robots" content="noindex, nofollow">{% endunless %}

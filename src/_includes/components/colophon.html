@@ -1,7 +1,7 @@
 <div class="colophon">
   <div class="colophon__about colophon__section">
     <div class="about">
-      {% include svg path="/assets/icons/Koers.svg#logo" %}
+      {% include svg.html path="/assets/icons/Koers.svg#logo" %}
 
       <ul>
         <li>Planning &amp; Design</li>
@@ -14,9 +14,9 @@
   <div class="colophon__contact-info colophon__section">
     <div class="contact-info">
       <ul>
-        <li>{% include components/email.html email=site.data.contact.email %}</li>
-        <li>{% include components/phone.html item=site.data.contact.phone %}</li>
-        <li>{% include components/address.html item=site.data.contact.address %}</li>
+        <li>{% include components/email.html email=contact.email %}</li>
+        <li>{% include components/phone.html item=contact.phone %}</li>
+        <li>{% include components/address.html item=contact.address %}</li>
         <li><button id="open-mailchimp" type="button">Contractor Sign-Up</button></li>
       </ul>
     </div>

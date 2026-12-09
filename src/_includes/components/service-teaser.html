@@ -1,8 +1,8 @@
-{% assign excerpt = service.content | split: site.excerpt_separator %}
+{% assign excerpt = service.templateContent | split: '<h4>' %}
 
 <div class="service-teaser">
-  <i class="icon icon--{{ service.icon }}"></i>
+  <i class="icon icon--{{ service.data.icon }}"></i>
 
-  <h2 class="service-teaser__title">{{ service.title | escape }}</h2>
+  <h2 class="service-teaser__title">{{ service.data.title | escape }}</h2>
   {{ excerpt[0] }}
 </div>

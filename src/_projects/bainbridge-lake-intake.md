@@ -1,7 +1,10 @@
 ---
+title: "Bainbridge Lake Intake"
+photo: /assets/images/projects/bainbridge-lake-intake/main.jpg
+photo_alt: "Bainbridge Lake Intake"
 location: Port Alberni, BC
 client: City of Port Alberni
-completed: 2017
+completed: "2017"
 cost: $390,000
 order: 1000
 tags:

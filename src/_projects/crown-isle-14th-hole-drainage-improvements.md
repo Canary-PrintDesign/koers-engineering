@@ -1,8 +1,11 @@
 ---
+title: "Crown Isle 14th Hole Drainage Improvements"
+photo: /assets/images/projects/crown-isle-14th-hole-drainage-improvements/thumbnail.jpg
+photo_alt: "Crown Isle 14th Hole Drainage Improvements"
 location: Comox Valley, BC
 client: Silverado Land Corporation
 cost: $450,000
-completed: 2019
+completed: "2019"
 tags:
   - storm/sewer
   - land-development

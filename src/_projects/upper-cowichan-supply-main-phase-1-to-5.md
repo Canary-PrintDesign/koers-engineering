@@ -1,8 +1,11 @@
 ---
+title: "Upper Cowichan Supply Main Phase 1 To 5"
+photo: /assets/images/projects/upper-cowichan-supply-main-phase-1-to-5/main.jpg
+photo_alt: "Upper Cowichan Supply Main Phase 1 To 5"
 location: Port Alberni, BC
 client: City of Port Alberni
 cost: $4,300,000
-completed: 2023
+completed: "2023"
 tags:
   - water
 order: 1000

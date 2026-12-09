@@ -1,7 +1,10 @@
 ---
+title: "Corfield Street Upgrade"
+photo: /assets/images/projects/corfield-street-upgrade/main.jpg
+photo_alt: "Corfield Street Upgrade"
 location: Parksville, BC
 client: City of Parksville
-completed: 2018
+completed: "2018"
 cost: $2,300,000
 order: 1000
 tags:

@@ -1,8 +1,11 @@
 ---
+title: "Temple Street Upgrades"
+photo: /assets/images/projects/temple-street-upgrades/main.jpg
+photo_alt: "Temple Street Upgrades"
 location: Parksville, BC
 client: City of Parksville
 cost: $5,000,000
-completed: 2016
+completed: "2016"
 tags:
   - water
   - storm/sewer

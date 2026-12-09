@@ -1,8 +1,11 @@
 ---
+title: "Pressure Reducing Valve Station Upgrades"
+photo: /assets/images/projects/pressure-reducing-valve-station-upgrades/main.jpg
+photo_alt: "Pressure Reducing Valve Station Upgrades"
 location: Nanaimo, BC
 client: City of Nanaimo
 cost: $365,000
-completed: 2018
+completed: "2018"
 tags:
   - water
 order: 1000

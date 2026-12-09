@@ -1,8 +1,11 @@
 ---
+title: "Beach Creek Culvert Replacement"
+photo: /assets/images/projects/beach-creek-culvert-replacement/main.jpg
+photo_alt: "Beach Creek Culvert Replacement"
 location: Qualicum Beach, BC
 client: Town of Qualicum Beach
 cost: $1,600,000
-completed: 2024
+completed: "2024"
 tags:
   - storm/sewer
 order: 1000

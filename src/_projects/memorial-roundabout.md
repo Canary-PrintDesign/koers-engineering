@@ -1,8 +1,11 @@
 ---
+title: "Memorial Roundabout"
+photo: /assets/images/projects/memorial-roundabout/main.jpg
+photo_alt: "Memorial Roundabout"
 location: Qualicum Beach, BC
 client: Town of Qualicum Beach
 cost: $3,000,000
-completed: 2022
+completed: "2022"
 tags:
   - transportation
 order: 1000

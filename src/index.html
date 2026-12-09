@@ -24,7 +24,7 @@ layout: default
     </p>
 
     <div class="service-list">
-      {% for service in site.services %}
+      {% for service in collections.services %}
         {% include components/service-teaser.html service=service %}
       {% endfor %}
     </div>
@@ -40,7 +40,7 @@ layout: default
     <p>Our projects comprise the full spectrum of municipal, residential, commercial, industrial, and environmental infrastructure development and upgrading, including:</p>
 
     <div class="project-list">
-      {% for project in site.projects %}
+      {% for project in collections.projects %}
         {% if forloop.index <= 3 %}
           {% include components/project-thumbnail.html project=project collapsed=true %}
         {% endif %}

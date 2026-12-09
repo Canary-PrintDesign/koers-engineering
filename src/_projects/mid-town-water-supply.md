@@ -1,8 +1,11 @@
 ---
+title: "Mid Town Water Supply"
+photo: /assets/images/projects/mid-town-water-supply/main.jpg
+photo_alt: "Mid Town Water Supply"
 location: Nanaimo, BC
 client: City of Nanaimo
 cost: $50,000,000
-completed: 2025
+completed: "2025"
 tags:
   - water
 order: 1000

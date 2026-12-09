@@ -1,7 +1,10 @@
 ---
+title: "Harmac Mill Water Supply"
+photo: /assets/images/projects/harmac-mill-water-supply/main.jpg
+photo_alt: "Harmac Mill Water Supply"
 location: South Nanaimo, BC
 client: Nanaimo Forest Products
-completed: 2018
+completed: "2018"
 cost: N/A
 order: 1000
 tags:

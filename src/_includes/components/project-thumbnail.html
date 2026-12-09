@@ -4,24 +4,24 @@
   <a
     id="{{ project.slug }}"
     data-tags="{{ project.tags | join: ',' }}"
-    href="/projects/{{ project.slug }}"
+    href="{{ project.url }}"
     class="project-thumbnail__link"
   >
     <div class="project-thumbnail {{ classes }}">
       <div class="project-thumbnail__image-wrapper">
-        <img src="/assets/images/projects/{{ project.slug }}/thumbnail.jpg" alt="{{ project.title | escape }}">
+        <img src="/assets/images{{ project.url }}/thumbnail.jpg" alt="{{ project.photo_alt | default: project.title | escape }}">
       </div>
 
       <div class="project-thumbnail__content">
         <h1 class="project-thumbnail__title">
           <span>
-            {{ project.title }}
+            {{ project.title | escape }}
           </span>
-          <small>{{ project.location }}</small>
+          <small>{{ project.location | escape }}</small>
         </h1>
 
         {% if include.collapsed != true %}
-          <p class="project-thumbnail__description">{{ project.paragraphs[0] | truncate: 240 }}</p>
+          <p class="project-thumbnail__description"></p>
         {% endif %}
       </div>
     </div>

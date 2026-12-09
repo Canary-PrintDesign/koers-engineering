@@ -1,8 +1,11 @@
 ---
+title: "Bamfield Water Treatment Plant"
+photo: /assets/images/projects/bamfield-water-treatment-plant/main.jpg
+photo_alt: "Bamfield Water Treatment Plant"
 location: Bamfield, BC
 client: Alberni-Clayoquot Regional District
 cost: $2,500,000
-completed: 2018
+completed: "2018"
 order: 1000
 tags:
   - water

@@ -1,4 +1,7 @@
 ---
+title: "Crown Isle Resort And Golf"
+photo: /assets/images/projects/crown-isle-resort-and-golf/main.jpg
+photo_alt: "Crown Isle Resort And Golf"
 location: Comox Valley, BC
 client: Silverado Land Corporation
 completed: 1991-2018+

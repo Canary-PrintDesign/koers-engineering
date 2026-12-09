@@ -1,5 +1,5 @@
-{%- if page.title -%}
-  {{- page.title -}}
+{%- if title -%}
+  {{- title -}}
 
   {%- if site.title -%}
     {%- if site.title-delimiter -%}
@@ -8,6 +8,6 @@
 
     {{- site.title -}}
   {%- endif -%}
-{%- else if site.title -%}
+{%- elsif site.title -%}
   {{- site.title -}}
 {%- endif -%}

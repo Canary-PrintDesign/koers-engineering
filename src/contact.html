@@ -5,40 +5,40 @@ class: contact
 ---
 <section class="hero feature feature--inverted">
   <div class="feature__wrapper">
-    <h1 class="feature__title feature__title--highlight">Contact Us</h1>
+    <h1 class="feature__title feature__title--highlight">{{ contact.heading | escape }}</h1>
   </div>
 </section>
 
 <section class="feature contact">
   <div class="feature__wrapper">
 
+    {% capture map_address %}{{ contact.address.street }}, {{ contact.address.city }}, {{ contact.address.state }}, {{ contact.address.country }}{% endcapture %}
     <div class="contact__map">
-      <iframe title="Map to Koers office" src="https://www.google.com/maps/embed/v1/place?q=194+Memorial+Avenue,+Parksville,+BC,+Canada&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
+      <iframe title="Map to Koers office" src="https://www.google.com/maps/embed/v1/place?q={{ map_address | url_encode }}&amp;key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></iframe>
     </div>
 
     <div class="contact__details">
       <p>
         <span itemprop="legalName"><strong>Koers &amp; Associates Engineering Ltd.</strong></span><br>
-        <em>Operating on Vancouver Island, B.C. Please contact our head office:</em>
+        <em>{{ contact.intro | escape }}</em>
       </p>
       <div class="contact__address" itemprop="address" itemscope itemtype="//schema.org/PostalAddress">
         <p>
           <span itemprop="streetAddress">
-            194 Memorial Avenue
-            P.O. Box 790
+            {{ contact.address.street | escape }}{% if contact.address.po %} {{ contact.address.po | escape }}{% endif %}
           </span>
         </p>
         <p>
-          <span itemprop="addressLocality">Parksville</span>, <span itemprop="addressRegion">BC</span>
+          <span itemprop="addressLocality">{{ contact.address.city | escape }}</span>, <span itemprop="addressRegion">{{ contact.address.state | escape }}</span>
         </p>
         <p>
-          <span itemprop="addressCountry">Canada</span> <span itemprop="postalCode">V9P 2G8</span>
+          <span itemprop="addressCountry">{{ contact.address.country | escape }}</span> <span itemprop="postalCode">{{ contact.address.zip | escape }}</span>
         </p>
       </div>
 
       <div class="contact__communication">
-        <p>Phone: <a href="tel:+12502483151"><span itemprop="telephone" content="+12502483151">(250)&nbsp;248&#8209;3151</span></a></p>
-        <p>Email: <a href="mailto:info@koers-eng.com"><span itemprop="email">info@koers-eng.com</span></a></p>
+        <p>Phone: <a href="tel:{{ contact.phone.value | escape }}"><span itemprop="telephone" content="{{ contact.phone.value | escape }}">{{ contact.phone.display | escape | replace: ' ', '&nbsp;' | replace: '-', '&#8209;' }}</span></a></p>
+        <p>Email: <a href="mailto:{{ contact.email | escape }}"><span itemprop="email">{{ contact.email | escape }}</span></a></p>
       </div>
     </div>
   </div>

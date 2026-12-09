@@ -1,8 +1,11 @@
 ---
+title: "College Heights Supply Main"
+photo: /assets/images/projects/college-heights-supply-main/thumbnail.jpg
+photo_alt: "College Heights Supply Main"
 location: Nanaimo, BC
 client: City of Nanaimo
 cost: $2,000,000
-completed: 2019
+completed: "2019"
 tags:
   - water
 order: 1000

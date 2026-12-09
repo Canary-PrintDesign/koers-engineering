@@ -1,4 +1,7 @@
 ---
+title: "Memorial Ave Upgrades"
+photo: /assets/images/projects/memorial-ave-upgrades/main.jpg
+photo_alt: "Memorial Ave Upgrades"
 location: Qualicum Beach, BC
 client: Town of Qualicum Beach
 cost: $4,600,000

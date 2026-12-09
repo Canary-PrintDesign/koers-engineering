@@ -1,0 +1,11 @@
+---
+permalink: /robots.txt
+eleventyExcludeFromCollections: true
+---
+User-agent: *
+{% if deployment.production -%}
+Disallow: /admin/
+Sitemap: {{ deployment.siteUrl }}/sitemap.xml
+{% else -%}
+Disallow: /
+{% endif -%}

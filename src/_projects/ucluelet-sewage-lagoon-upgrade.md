@@ -1,8 +1,11 @@
 ---
+title: "Ucluelet Sewage Lagoon Upgrade"
+photo: /assets/images/projects/ucluelet-sewage-lagoon-upgrade/main.jpg
+photo_alt: "Ucluelet Sewage Lagoon Upgrade"
 location: Ucluelet, BC
 client: District of Ucluelet
 cost: $1,000,000
-completed: 2017
+completed: "2017"
 tags:
   - storm/sewer
 order: 1000

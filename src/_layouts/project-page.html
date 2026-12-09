@@ -1,47 +1,41 @@
 ---
-layout: default
-asset-path: '/assets/images/projects'
+layout: default.html
 ---
-{% capture base-image-path %}{{ layout.asset-path }}/{{ page.slug }}{% endcapture %}
-{% assign content = page.content | split: site.excerpt_separator %}
-
+{% assign hero_photo = photo | projectPhoto: page.fileSlug %}
 <section class="project-hero">
   <div class="project-hero__wrapper">
-    <img class="project-hero__image" src="{{ base-image-path }}/main.jpg" alt="">
-    <h1 class="project-hero__title">{{ page.title | escape }}</h1>
+    {% if hero_photo %}
+      <img class="project-hero__image" src="{{ hero_photo | escape }}" alt="{{ photo_alt | default: title | escape }}">
+    {% endif %}
+    <h1 class="project-hero__title">{{ title | escape }}</h1>
     <ul class="project-information">
-      <li>{{ page.client }}</li>
-      <li>{{ page.location }}</li>
-      <li>Completed {{ page.completed }}</li>
+      {% if client %}<li>{{ client | escape }}</li>{% endif %}
+      {% if location %}<li>{{ location | escape }}</li>{% endif %}
+      {% if completed %}<li>Completed {{ completed | escape }}</li>{% endif %}
     </ul>
   </div>
 </section>
 
 <div class="project-body">
-  {% for paragraph in content %}
-    {% capture image-path %}{{ base-image-path }}/{{ forloop.index }}.jpg{% endcapture %}
-    {% assign has-image = nil %}
-    {% for static_file in site.static_files %}
-      {% if static_file.path == image-path %}
-        {% assign has-image = 'has-image' %}
-      {% endif %}
-    {% endfor %}
-
-    <section class="project-section {{ has-image }}">
-      {{ paragraph }}
-
-      {% if has-image %}
+  {% assign sections = content | projectSections: page.fileSlug %}
+  {% for section in sections %}
+    {% capture image_path %}/assets/images/projects/{{ page.fileSlug }}/{{ forloop.index }}.jpg{% endcapture %}
+    {% assign has_image = image_path | hasSourceAsset %}
+    <section class="project-section{% if has_image %} has-image{% endif %}">
+      {{ section }}
+      {% if has_image %}
         <div class="project-section__image-wrapper">
-          <img src="{{ image-path }}" alt="{{ page.title | escape }}">
+          <img src="{{ image_path }}" alt="{{ title | escape }}">
         </div>
       {% endif %}
     </section>
   {% endfor %}
 </div>
 
-<dl class="construction-cost">
-  <dt>Construction Cost</dt>
-  <dd>{{ page.cost }}</dd>
-</dl>
-
+{% if cost %}
+  <dl class="construction-cost">
+    <dt>Construction Cost</dt>
+    <dd>{{ cost | escape }}</dd>
+  </dl>
+{% endif %}
 {% include components/project-cta.html %}

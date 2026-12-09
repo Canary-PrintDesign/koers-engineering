@@ -1,4 +1,7 @@
 ---
+title: "Lantzville Sewer System"
+photo: /assets/images/projects/lantzville-sewer-system/main.jpg
+photo_alt: "Lantzville Sewer System"
 location: Lantzville, BC
 client: District of Lantzville
 cost: N/A

@@ -1,8 +1,11 @@
 ---
+title: "Lambert Avenue Utility Upgrades"
+photo: /assets/images/projects/lambert-avenue-utility-upgrades/thumbnail.jpg
+photo_alt: "Lambert Avenue Utility Upgrades"
 location: Nanaimo, BC
 client: City of Nanaimo
 cost: $1,500,000
-completed: 2019
+completed: "2019"
 tags:
   - water
   - storm/sewer

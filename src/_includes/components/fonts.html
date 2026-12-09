@@ -1,6 +1,6 @@
-{%- if site.fonts %}
+{%- if fonts %}
   {% capture fontstring %}
-  {% for font in site.data.fonts %}
+  {% for font in fonts %}
     {{ font.name -}}
 
     {%- if font.weight -%}

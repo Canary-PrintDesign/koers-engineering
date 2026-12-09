@@ -1,9 +1,9 @@
 {% if include.item %}
 <span itemprop="address" itemscope itemtype="//schema.org/PostalAddress">
-  <span class="icon icon--location">{% if include.item.street %}<span itemprop="streetAddress">{{ include.item.street }}</span>{% endif %}
-    {% if include.item.po %}<span itemprop="addressLocality">{{ include.item.po }}</span>{% endif %}<br>
-    {% if include.item.city %}<span itemprop="addressLocality">{{ include.item.city }},{% endif %} {% if include.item.state %}{{ include.item.state }},</span>{% endif %}
-    {% if include.item.zip %}<span itemprop="postalCode">{{ include.item.zip }}</span>{% endif %}
+  <span class="icon icon--location">{% if include.item.street %}<span itemprop="streetAddress">{{ include.item.street | escape }}</span>{% endif %}
+    {% if include.item.po %}<span itemprop="addressLocality">{{ include.item.po | escape }}</span>{% endif %}<br>
+    {% if include.item.city %}<span itemprop="addressLocality">{{ include.item.city | escape }},{% endif %} {% if include.item.state %}{{ include.item.state | escape }},</span>{% endif %}
+    {% if include.item.zip %}<span itemprop="postalCode">{{ include.item.zip | escape }}</span>{% endif %}
   </span>
 </span>
 {% endif %}

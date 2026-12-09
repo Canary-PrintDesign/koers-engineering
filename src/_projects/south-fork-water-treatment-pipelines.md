@@ -1,7 +1,10 @@
 ---
+title: "South Fork Water Treatment Pipelines"
+photo: /assets/images/projects/south-fork-water-treatment-pipelines/main.jpg
+photo_alt: "South Fork Water Treatment Pipelines"
 location: South Nanaimo, BC
 client: City of Nanaimo
-completed: 2013
+completed: "2013"
 cost: $8,800,000
 order: 1000
 tags:

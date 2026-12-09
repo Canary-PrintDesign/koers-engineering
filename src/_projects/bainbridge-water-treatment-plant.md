@@ -1,7 +1,10 @@
 ---
+title: "Bainbridge Water Treatment Plant"
+photo: /assets/images/projects/bainbridge-water-treatment-plant/main.jpg
+photo_alt: "Bainbridge Water Treatment Plant"
 location: Port Alberni, BC
 client: City of Port Alberni
-completed: 2016
+completed: "2016"
 cost: $3,300,000
 order: 1000
 tags:

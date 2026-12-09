@@ -1,8 +1,11 @@
 ---
+title: "Harwood Drive Reservoir And Pump Station"
+photo: /assets/images/projects/harwood-drive-reservoir-and-pump-station/main.jpg
+photo_alt: "Harwood Drive Reservoir And Pump Station"
 location: Lantzville, BC
 client: District of Lantzville
 cost: $3,000,000
-completed: 2020
+completed: "2020"
 tags:
   - water
 order: 1000

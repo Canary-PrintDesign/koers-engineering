@@ -2,9 +2,9 @@
 <meta http-equiv="cleartype" content="on">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="page-datetime" content="{% if page.date-modified %}{{page.date-modified}}{% else if page.date-created %}{{page.date-created}}{% else %}{{site.time | date: "%Y-%m-%d"}}{% endif %}">
+<meta name="page-datetime" content="{% if date-modified %}{{date-modified}}{% elsif date-created %}{{date-created}}{% else %}{{"now" | date: "%Y-%m-%d"}}{% endif %}">
 <meta name="author" content="/humans.txt">
-<meta name="keywords" content="{{page.keywords | escape}} {{site.keywords | escape}}">
+<meta name="keywords" content="{{keywords | escape}} {{site.keywords | escape}}">
 <meta name="no-email-collection" content="/terms-of-service">
 <meta name="description" content="{{site.description | escape}}">
 

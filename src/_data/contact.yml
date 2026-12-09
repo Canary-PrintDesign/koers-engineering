@@ -1,7 +1,9 @@
+heading: Contact Us
+intro: 'Operating on Vancouver Island, B.C. Please contact our head office:'
 email: info@koers-eng.com
 
 phone:
-  value: 12502483151
+  value: '+12502483151'
   display: (250) 248-3151
 
 address:
@@ -9,4 +11,5 @@ address:
   street: 194 Memorial Avenue
   city: Parksville
   state: BC
+  country: Canada
   zip: V9P 2G8

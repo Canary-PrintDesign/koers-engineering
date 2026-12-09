@@ -1,8 +1,11 @@
 ---
+title: "Lantzville Core Revitalization"
+photo: /assets/images/projects/lantzville-core-revitalization/main.jpg
+photo_alt: "Lantzville Core Revitalization"
 location: Lantzville, BC
 client: District of Lantzville
 cost: $960,000
-completed: 2023
+completed: "2023"
 tags:
   - storm/sewer
 order: 1000

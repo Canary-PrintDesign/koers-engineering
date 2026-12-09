@@ -1,8 +1,11 @@
 ---
+title: "Holland Creek Supply Main Phase 1"
+photo: /assets/images/projects/holland-creek-supply-main-phase-1/thumbnail.jpg
+photo_alt: "Holland Creek Supply Main Phase 1"
 location: Ladysmith, BC
 client: Town of Ladysmith
 cost: $350,000
-completed: 2020
+completed: "2020"
 tags:
   - water
 order: 1000

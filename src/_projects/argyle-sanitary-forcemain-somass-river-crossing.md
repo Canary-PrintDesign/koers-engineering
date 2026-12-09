@@ -1,8 +1,11 @@
 ---
+title: "Argyle Sanitary Forcemain Somass River Crossing"
+photo: /assets/images/projects/argyle-sanitary-forcemain-somass-river-crossing/main.jpg
+photo_alt: "Argyle Sanitary Forcemain Somass River Crossing"
 location: Port Alberni, BC
 client: City of Port Alberni
 cost: $3,200,000
-completed: 2022
+completed: "2022"
 tags:
   - storm/sewer
 order: 1000

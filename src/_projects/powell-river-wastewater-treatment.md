@@ -1,8 +1,11 @@
 ---
+title: "Powell River Wastewater Treatment"
+photo: /assets/images/projects/powell-river-wastewater-treatment/main.jpg
+photo_alt: "Powell River Wastewater Treatment"
 location: Powell River, BC
 client: Associated Engineering / City of Powell River
 cost: $18,400,000
-completed: 2023
+completed: "2023"
 tags:
   - storm/sewer
 order: 1000

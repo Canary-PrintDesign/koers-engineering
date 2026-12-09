@@ -1,8 +1,11 @@
 ---
+title: "East Village Revitalization"
+photo: /assets/images/projects/east-village-revitalization/main.jpg
+photo_alt: "East Village Revitalization"
 location: Qualicum Beach, BC
 client: Town of Qualicum Beach
 cost: $2,700,000
-completed: 2023
+completed: "2023"
 tags:
   - storm/sewer
   - transportation

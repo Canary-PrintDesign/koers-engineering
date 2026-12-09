@@ -8,7 +8,7 @@
   {% endcapture %}
 
   {% capture active %}
-    {% if page.class contains class %}is-active{% endif %}
+    {% if class contains class %}is-active{% endif %}
   {% endcapture %}
 
   <a class="site-nav__link {{ class }}" href="{{ include.item.url }}">
