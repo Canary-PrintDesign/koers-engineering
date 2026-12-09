@@ -178,3 +178,26 @@
     color: CanvasText;
   }
 }
+
+#nc-root [data-koers-job-status] {
+  display: inline-block;
+  padding: 2px 9px;
+  border: 1px solid var(--koers-status-border);
+  border-radius: 999px;
+  background-color: var(--koers-status-background);
+  color: var(--koers-status-text);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+#nc-root [data-koers-job-status="active"] {
+  --koers-status-background: #e6f5ea;
+  --koers-status-text: #195735;
+  --koers-status-border: #a5cfb2;
+}
+
+#nc-root [data-koers-job-status="inactive"] {
+  --koers-status-background: #fce8e8;
+  --koers-status-text: #8d2424;
+  --koers-status-border: #e7b1b1;
+}
