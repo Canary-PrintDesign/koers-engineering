@@ -139,6 +139,11 @@ collections:
     slug: '{{slug}}'
     preview_path: 'careers/{{slug}}/'
     identifier_field: title
+    summary: '{{title}} — {{status}}'
+    sortable_fields: [title, status]
+    table_columns:
+      - { field: title, label: Job Position }
+      - { field: status, label: Active/Inactive }
     fields:
       - { name: title, label: Job title, widget: string }
       - name: status
