@@ -1,0 +1,180 @@
+.koers-admin {
+  --koers-blue: hsl(212 58% 24%);
+  --koers-navy: hsl(223 39% 9%);
+  --koers-gold: hsl(40 86% 60%);
+  --koers-pale-gold: hsl(42 91% 92%);
+  --koers-sans: Lato, "Helvetica Neue", Arial, sans-serif;
+  --koers-serif: "Libre Baskerville", Georgia, serif;
+
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-width: 0;
+  height: 100dvh;
+  margin: 0;
+  background: var(--koers-navy);
+  font-family: var(--koers-sans);
+}
+
+.koers-admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px clamp(16px, 4vw, 52px);
+  border-bottom: 4px solid var(--koers-gold);
+  background: #fff;
+  color: var(--koers-blue);
+}
+
+.koers-admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.koers-admin-brand img {
+  display: block;
+  width: clamp(124px, 18vw, 177px);
+  height: auto;
+}
+
+.koers-admin-brand span {
+  padding-left: 20px;
+  border-left: 1px solid #d0d7de;
+  font-family: var(--koers-serif);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.koers-admin-site-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  color: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.koers-admin-site-link:hover {
+  background: var(--koers-pale-gold);
+  color: var(--koers-navy);
+}
+
+.koers-admin-site-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.koers-admin #nc-root {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* The pinned Sveltia version calls its sign-in wrapper .container and its inner panel .inner. */
+#nc-root .main > .container:has(> .inner) {
+  padding: clamp(16px, 4vw, 56px);
+  background: linear-gradient(115deg, #10192be8, #1938578c),
+    url("../assets/images/bainbridge-bg.jpg") center / cover no-repeat;
+}
+
+#nc-root .main > .container > .inner {
+  box-sizing: border-box;
+  width: min(100%, 450px);
+  min-width: 0;
+  min-height: 0;
+  gap: 22px;
+  padding: clamp(24px, 5vw, 45px);
+  border: 1px solid var(--sui-primary-border-color);
+  border-top: 4px solid var(--koers-gold);
+  border-radius: 12px;
+  background: var(--sui-primary-background-color);
+  box-shadow: 0 18px 64px #08132055;
+  text-align: center;
+}
+
+#nc-root .main > .container > .inner > .logo {
+  box-sizing: content-box;
+  width: 54px;
+  height: 54px;
+  padding: 9px;
+  border-radius: 10px;
+  background: #fff;
+  object-fit: contain;
+}
+
+#nc-root .main > .container > .inner > h1 {
+  margin: 0;
+  font-family: var(--koers-serif);
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  line-height: 1.3;
+}
+
+#nc-root .main > .container > .inner .buttons {
+  width: 100%;
+}
+
+#nc-root .main > .container > .inner .buttons > .button {
+  width: 100%;
+  min-height: 44px;
+}
+
+#nc-root .main > .powered-by {
+  z-index: 102;
+  bottom: 9px;
+  color: #fff;
+  pointer-events: none;
+}
+
+/* Retain the native high-contrast palette. */
+:root:not([data-contrast="more"]) .koers-admin .app-shell {
+  --sui-button-primary-background-color: var(--koers-gold);
+  --sui-button-primary-background-color-active: #ffcf6b;
+  --sui-button-primary-background-color-focus: #ffcf6b;
+  --sui-button-primary-foreground-color: var(--koers-navy);
+  --sui-button-primary-foreground-color-active: var(--koers-navy);
+  --sui-button-primary-foreground-color-focus: var(--koers-navy);
+}
+
+:root:not([data-contrast="more"]) #nc-root .main > .container > .inner .buttons > .button {
+  --sui-button-secondary-background-color: var(--koers-blue);
+  --sui-button-secondary-background-color-active: #2b5280;
+  --sui-button-secondary-background-color-focus: #2b5280;
+  --sui-button-secondary-background-color-pressed: #0e2038;
+  --sui-button-secondary-foreground-color: #fff;
+  --sui-button-secondary-foreground-color-active: #fff;
+  --sui-button-secondary-foreground-color-focus: #fff;
+  --sui-button-secondary-foreground-color-pressed: #fff;
+}
+
+:root[data-theme="dark"] .koers-admin-header {
+  background: var(--koers-navy);
+  color: #fff;
+}
+
+:root[data-theme="dark"] .koers-admin-brand img {
+  filter: invert(1);
+}
+
+@media (max-width: 560px) {
+  .koers-admin-brand span {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  #nc-root .main > .container:has(> .inner) {
+    background: Canvas;
+  }
+
+  #nc-root .main > .powered-by {
+    color: CanvasText;
+  }
+}

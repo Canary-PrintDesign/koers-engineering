@@ -8,10 +8,23 @@ eleventyExcludeFromCollections: true
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="/favicon.ico">
+  {% include components/fonts.html %}
+  <link rel="stylesheet" href="/admin/koers.css">
   <link rel="cms-config-url" type="text/yaml" href="/admin/config.yml">
-  <title>Koers Engineering | Content Editor</title>
+  <title>Koers Website Editor</title>
 </head>
-<body>
+<body class="koers-admin">
+  <header class="koers-admin-header">
+    <div class="koers-admin-brand">
+      <img src="/assets/icons/Koers.svg" width="289" height="82" alt="Koers &amp; Associates Engineering Ltd.">
+      <span>Website editor</span>
+    </div>
+    <a class="koers-admin-site-link" href="{{ deployment.previewUrl | escape }}" target="_blank" rel="noopener">
+      {% if deployment.production %}View website{% else %}View staging site{% endif %}
+      <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+  <div id="nc-root"></div>
   <script src="/admin/sveltia-cms.js"></script>
 </body>
 </html>

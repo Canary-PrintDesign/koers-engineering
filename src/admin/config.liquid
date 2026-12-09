@@ -15,11 +15,13 @@ backend:
 publish_mode: simple
 site_url: {{ deployment.previewUrl | json }}
 display_url: {{ deployment.previewUrl | json }}
-logo_url: {{ "/assets/icons/Koers.svg" | htmlBaseUrl | json }}
+logo:
+  src: {{ "/favicon/android-chrome-144x144.png" | htmlBaseUrl | json }}
+  show_in_header: false
 {% raw %}
 media_folder: src/assets/images
 public_folder: /assets/images
-app_title: Koers Engineering
+app_title: Koers Website Editor
 collections:
   - name: projects
     label: Projects

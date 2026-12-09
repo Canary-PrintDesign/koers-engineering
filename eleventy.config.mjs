@@ -62,6 +62,7 @@ export default function (config) {
   config.addPassthroughCopy('src/favicon');
   config.addPassthroughCopy('src/favicon.ico');
   config.addPassthroughCopy('src/humans.txt');
+  config.addPassthroughCopy('src/admin/koers.css');
   config.addPassthroughCopy({
     'node_modules/@sveltia/cms/dist/sveltia-cms.js': 'admin/sveltia-cms.js',
     'node_modules/@sveltia/cms/dist/chunks': 'admin/chunks',
