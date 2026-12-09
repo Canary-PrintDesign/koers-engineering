@@ -127,39 +127,38 @@ collections:
           - { name: closing, label: Closing copy, widget: markdown }
           - *photo
           - *photo_alt
-      - name: engineer-in-training
-        label: Careers – Engineer-in-Training
-        file: src/_data/jobs/engineer-in-training.json
-        format: json
-        preview_path: careers/engineer-in-training/
-        fields: &job_fields
-          - { name: label, label: Job title, widget: string }
-          - { name: hero_heading, label: Main heading, widget: string }
-          - { name: heading, label: Posting heading, widget: string }
-          - { name: intro, label: Introduction, widget: markdown }
-          - { name: details, label: Job details and application instructions, widget: markdown }
-      - name: project-engineer
-        label: Careers – Project Engineer
-        file: src/_data/jobs/project-engineer.json
-        format: json
-        preview_path: careers/project-engineer/
-        fields: *job_fields
-      - name: field-technologist
-        label: Careers – Field Technologist
-        file: src/_data/jobs/field-technologist.json
-        format: json
-        preview_path: careers/field-technologist/
-        fields: *job_fields
-      - name: construction-technologist
-        label: Careers – Construction Technologist
-        file: src/_data/jobs/construction-technologist.json
-        format: json
-        preview_path: careers/construction-technologist/
-        fields: *job_fields
-      - name: office-admin
-        label: Careers – Office Administrator
-        file: src/_data/jobs/office-admin.json
-        format: json
-        preview_path: careers/office-admin/
-        fields: *job_fields
+  - name: job-postings
+    label: Job Postings
+    label_singular: Job Posting
+    folder: src/_jobs
+    create: true
+    delete: false
+    duplicate: false
+    format: yaml-frontmatter
+    extension: md
+    slug: '{{slug}}'
+    preview_path: 'careers/{{slug}}/'
+    identifier_field: title
+    fields:
+      - { name: title, label: Job title, widget: string }
+      - { name: listed, label: List on Careers, widget: boolean, default: true, hint: Turn off to remove the link from Careers while keeping the posting URL available. }
+      - { name: hero_heading, label: Main heading, widget: string, default: Join the team!, required: false }
+      - { name: heading, label: Posting heading, widget: string, required: false, hint: Leave blank to use the job title. }
+      - { name: intro, label: Introduction, widget: markdown, required: false }
+      - { name: body, label: Job details and application instructions, widget: markdown }
+  - name: site-pages
+    label: Site Pages
+    label_singular: Site Page
+    folder: src/_site-pages
+    create: true
+    delete: false
+    duplicate: false
+    format: yaml-frontmatter
+    extension: md
+    slug: '{{slug}}'
+    preview_path: 'pages/{{slug}}/'
+    identifier_field: title
+    fields:
+      - { name: title, label: Page title, widget: string }
+      - { name: body, label: Page content, widget: markdown }
 {% endraw %}

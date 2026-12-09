@@ -49,6 +49,10 @@ export default function (config) {
       thumbnail: projectThumbnail(entry.data, entry.fileSlug),
     })));
 
+  config.addCollection('listedJobs', collection => collection.getFilteredByGlob('src/_jobs/*.md')
+    .filter(entry => entry.data.listed)
+    .sort((a, b) => a.fileSlug.localeCompare(b.fileSlug, 'en')));
+
   config.addCollection('services', collection => collection.getFilteredByGlob('src/_services/*.md')
     .sort((a, b) => a.fileSlug.localeCompare(b.fileSlug, 'en')));
 

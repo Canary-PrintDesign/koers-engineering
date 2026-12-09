@@ -24,14 +24,15 @@ class: careers
       <h1 class="feature__title feature__title--highlight">{{ careers.apply_heading | escape }}</h1>
 
       {{ careers.apply | markdown }}
-      <p>
-        <strong>Current Career Opportunities:</strong>
-        <br>
-        <a href="/careers/engineer-in-training"> {{ jobs["engineer-in-training"].label | escape }}</a>
-        <br>
-        <a href="/careers/project-engineer"> {{ jobs["project-engineer"].label | escape }}</a>
-        <br>
-      </p>
+      {% if collections.listedJobs.size > 0 %}
+        <p>
+          <strong>Current Career Opportunities:</strong>
+          {% for job in collections.listedJobs %}
+            <br>
+            <a href="{{ job.url }}">{{ job.data.title | escape }}</a>
+          {% endfor %}
+        </p>
+      {% endif %}
       {{ careers.closing | markdown }}
 
     </div>
