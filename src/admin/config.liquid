@@ -15,11 +15,11 @@ backend:
 publish_mode: simple
 site_url: {{ deployment.previewUrl | json }}
 display_url: {{ deployment.previewUrl | json }}
+logo_url: {{ "/assets/icons/Koers.svg" | htmlBaseUrl | json }}
 {% raw %}
 media_folder: src/assets/images
 public_folder: /assets/images
 app_title: Koers Engineering
-logo_url: /assets/icons/Koers.svg
 collections:
   - name: projects
     label: Projects

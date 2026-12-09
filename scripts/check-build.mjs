@@ -5,6 +5,7 @@ import { load } from 'js-yaml';
 import { parse } from 'parse5';
 
 const origin = 'https://koers.invalid';
+const basePath = (process.env.KOERS_PATH_PREFIX || '').replace(/\/$/, '');
 const problems = [];
 
 function checkLinks(node, route) {
@@ -12,7 +13,11 @@ function checkLinks(node, route) {
     if (!['href', 'src'].includes(name) || !value) continue;
     const url = new URL(value, new URL(route, origin));
     if (url.origin !== origin) continue;
-    const output = join('dist', decodeURIComponent(url.pathname));
+    if (basePath && !url.pathname.startsWith(basePath + '/') && url.pathname !== basePath) {
+      problems.push(`${route}: ${value}`);
+      continue;
+    }
+    const output = join('dist', decodeURIComponent(url.pathname.slice(basePath.length)));
     if (!existsSync(output) && !existsSync(join(output, 'index.html'))) {
       problems.push(`${route}: ${value}`);
     }
@@ -22,7 +27,7 @@ function checkLinks(node, route) {
 
 const htmlFiles = readdirSync('dist', { recursive: true }).filter(file => file.endsWith('.html'));
 for (const file of htmlFiles) {
-  checkLinks(parse(readFileSync(join('dist', file), 'utf8')), `/${file}`);
+  checkLinks(parse(readFileSync(join('dist', file), 'utf8')), `${basePath}/${file}`);
 }
 assert.deepEqual(problems, [], 'Every internal link and referenced asset should exist.');
 
@@ -41,6 +46,6 @@ for (const name of readdirSync('src/_projects').filter(file => file.endsWith('.m
   const slug = name.slice(0, -3);
   const route = `/projects/${slug}/`;
   assert(existsSync(join('dist', route, 'index.html')), `Missing project page: ${route}`);
-  assert(index.includes(`href="${route}"`), `Missing portfolio card: ${route}`);
+  assert(index.includes(`href="${basePath}${route}"`), `Missing portfolio card: ${route}`);
 }
 console.log(`Checked links in ${htmlFiles.length} HTML pages, all project routes and ${usedCategories.size} category filters.`);

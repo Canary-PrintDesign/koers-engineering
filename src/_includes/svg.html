@@ -1,5 +1,5 @@
 {% if include.path %}
   <svg {% if include.viewbox %}viewBox="{{ include.viewbox }}"{% endif %}>
-    <use xlink:href="{{ include.path }}"></use>
+    <use xlink:href="{{ include.path | htmlBaseUrl }}"></use>
   </svg>
 {% endif %}

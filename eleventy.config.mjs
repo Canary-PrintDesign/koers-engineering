@@ -1,3 +1,4 @@
+import { HtmlBasePlugin } from '@11ty/eleventy';
 import { existsSync } from 'node:fs';
 import { load } from 'js-yaml';
 import markdownIt from 'markdown-it';
@@ -24,6 +25,7 @@ function projectThumbnail(project, slug) {
 }
 
 export default function (config) {
+  config.addPlugin(HtmlBasePlugin);
   config.setLiquidOptions({ jekyllInclude: true, dynamicPartials: false });
   config.setLibrary('md', markdown);
   config.addDataExtension('yml', contents => load(contents));
@@ -62,6 +64,7 @@ export default function (config) {
   });
 
   return {
+    pathPrefix: process.env.KOERS_PATH_PREFIX || '/',
     dir: { input: 'src', output: 'dist', layouts: '_layouts' },
     htmlTemplateEngine: 'liquid',
     markdownTemplateEngine: false,
