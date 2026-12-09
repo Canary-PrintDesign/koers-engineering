@@ -5,17 +5,15 @@ class: careers
 ---
 <section class="hero feature feature--inverted">
   <div class="feature__wrapper">
-    <h1 class="feature__title feature__title--highlight">Join the team!</h1>
+    <h1 class="feature__title feature__title--highlight">{{ careers.hero_heading | escape }}</h1>
   </div>
 </section>
 
 <section class="feature feature--inverted">
   <div class="feature__wrapper">
-    <h1 class="feature__title feature__title--highlight">The Co-Owners of Koers &amp; Associated</h1>
+    <h1 class="feature__title feature__title--highlight">{{ careers.about_heading | escape }}</h1>
 
-    <p>
-      Koers &amp; Associated Engineering LTD. consists of talented people working together to deliver exceptional service to our clients.  We are committed to providing an engaging workplace, to work hard, have fun, and make a positive difference in the communities where we live and work.  We are always looking for skilled, dynamic and enthusiastic people to join our team.
-    </p>
+    {{ careers.about | markdown }}
 
   </div>
 </section>
@@ -23,29 +21,23 @@ class: careers
 <section class="feature feature--secondary feature--flip">
   <div class="feature__wrapper">
     <div class="content__wrapper">
-      <h1 class="feature__title feature__title--highlight">Apply now!</h1>
+      <h1 class="feature__title feature__title--highlight">{{ careers.apply_heading | escape }}</h1>
 
-      <p>
-        If you are interested in any current or future career opportunities please email your cover letter and resume to <a href="mailto:careers@koers-eng.com">careers@koers-eng.com</a>.  Applicants selected for interviews will be contacted.
-      </p>
+      {{ careers.apply | markdown }}
       <p>
         <strong>Current Career Opportunities:</strong>
         <br>
-        <a href="/careers/engineer-in-training">Engineer-in-Training</a>
+        <a href="/careers/engineer-in-training"> {{ jobs["engineer-in-training"].label | escape }}</a>
         <br>
-        <a href="/careers/project-engineer">Project Engineer</a>
+        <a href="/careers/project-engineer"> {{ jobs["project-engineer"].label | escape }}</a>
         <br>
       </p>
-      <p>
-        Check back another time, or email us your resume and we'll keep it on file.
-        <br>
-        We look forward to hearing from you
-      </p>
+      {{ careers.closing | markdown }}
 
     </div>
 
     <div class="image-wrapper">
-      <img src="/assets/images/careers-1.jpg" alt="Koers staff working together">
+      <img src="{{ careers.photo | escape }}" alt="{{ careers.photo_alt | escape }}">
     </div>
   </div>
 </section>

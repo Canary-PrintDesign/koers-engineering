@@ -1,0 +1,24 @@
+---
+layout: default.html
+---
+{% assign job = jobs[job_key] %}
+<section class="hero feature feature--inverted">
+  <div class="feature__wrapper">
+    <h1 class="feature__title feature__title--highlight">{{ job.hero_heading | escape }}</h1>
+  </div>
+</section>
+
+<section class="feature feature--inverted">
+  <div class="feature__wrapper">
+    <h1 class="feature__title feature__title--highlight">{{ job.heading | escape }}</h1>
+    {{ job.intro | markdown }}
+  </div>
+</section>
+
+<section class="feature feature--secondary">
+  <div class="feature__wrapper">
+    <div class="content__wrapper">
+      {{ job.details | markdown }}
+    </div>
+  </div>
+</section>

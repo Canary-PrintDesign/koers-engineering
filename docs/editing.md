@@ -3,7 +3,7 @@
 1. Open `/admin/` on the site you want to edit. Use `https://staging.koers-eng.com/admin/` for practice.
 2. Select **Sign in with GitHub** and use your own GitHub account. Authorize the Koers app if GitHub asks.
 3. For a portfolio entry, open **Projects**, then select an existing project or create a new one. Enter a title and description, pick one or more categories, upload a photo and describe the photo in **Photo alt text**. Add the client, location, completion year and cost when available.
-4. For a basic page edit, open **Pages**, then choose **About** or **Contact**. Contact details also appear in the site footer.
+4. For a basic page edit, open **Pages**, then choose **About**, **Contact**, **Careers**, or one of the individual **Careers – [job title]** entries. Contact details also appear in the site footer.
 5. Select **Save** to publish, then open the public page after the site rebuilds. For a new project, visit **Projects** and select its category to check that it appears.
 
 ## Correcting or restoring an edit

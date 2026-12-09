@@ -113,4 +113,53 @@ collections:
               - { name: state, label: Province, widget: string }
               - { name: country, label: Country, widget: string }
               - { name: zip, label: Postal code, widget: string }
+      - name: careers
+        label: Careers
+        file: src/_data/careers.json
+        format: json
+        preview_path: careers/
+        fields:
+          - { name: hero_heading, label: Main heading, widget: string }
+          - { name: about_heading, label: Company heading, widget: string }
+          - { name: about, label: Company introduction, widget: markdown }
+          - { name: apply_heading, label: Application heading, widget: string }
+          - { name: apply, label: Application instructions, widget: markdown }
+          - { name: closing, label: Closing copy, widget: markdown }
+          - *photo
+          - *photo_alt
+      - name: engineer-in-training
+        label: Careers – Engineer-in-Training
+        file: src/_data/jobs/engineer-in-training.json
+        format: json
+        preview_path: careers/engineer-in-training/
+        fields: &job_fields
+          - { name: label, label: Job title, widget: string }
+          - { name: hero_heading, label: Main heading, widget: string }
+          - { name: heading, label: Posting heading, widget: string }
+          - { name: intro, label: Introduction, widget: markdown }
+          - { name: details, label: Job details and application instructions, widget: markdown }
+      - name: project-engineer
+        label: Careers – Project Engineer
+        file: src/_data/jobs/project-engineer.json
+        format: json
+        preview_path: careers/project-engineer/
+        fields: *job_fields
+      - name: field-technologist
+        label: Careers – Field Technologist
+        file: src/_data/jobs/field-technologist.json
+        format: json
+        preview_path: careers/field-technologist/
+        fields: *job_fields
+      - name: construction-technologist
+        label: Careers – Construction Technologist
+        file: src/_data/jobs/construction-technologist.json
+        format: json
+        preview_path: careers/construction-technologist/
+        fields: *job_fields
+      - name: office-admin
+        label: Careers – Office Administrator
+        file: src/_data/jobs/office-admin.json
+        format: json
+        preview_path: careers/office-admin/
+        fields: *job_fields
 {% endraw %}
