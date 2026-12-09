@@ -1,6 +1,6 @@
 ---
 title: Field Technologist
-listed: false
+status: inactive
 hero_heading: Join the team!
 heading: 'Wanted: Field Technologist'
 intro: We are looking to add technical depth to our company to support our steady and expanding workload. We are currently seeking a Field Technologist with a strong surveying background to operate out of our Parksville, BC office.

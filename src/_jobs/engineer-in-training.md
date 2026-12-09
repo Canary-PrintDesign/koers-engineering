@@ -1,6 +1,6 @@
 ---
 title: Engineer-in-Training
-listed: true
+status: active
 hero_heading: Join the team!
 heading: 'Wanted: Engineer-in-Training'
 intro: |-

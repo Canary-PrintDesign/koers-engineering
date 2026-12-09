@@ -1,6 +1,6 @@
 ---
 title: Office Administrator
-listed: false
+status: inactive
 hero_heading: Join the team!
 heading: 'Wanted: Office Administrator Part Time'
 intro: Koers & Associates Engineering is currently seeking a permanent part-time office administrator to join our firm located in Parkville, BC. This position is approximately 25 hours per week, Monday to Friday, and best suited for an individual with some flexibility to provide additional coverage as needed. This is a salaried position offering a competitive wage (depending on experience), with a preferred start date of April 11 th , 2023 or earlier.

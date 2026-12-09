@@ -24,10 +24,10 @@ class: careers
       <h1 class="feature__title feature__title--highlight">{{ careers.apply_heading | escape }}</h1>
 
       {{ careers.apply | markdown }}
-      {% if collections.listedJobs.size > 0 %}
+      {% if collections.activeJobs.size > 0 %}
         <p>
           <strong>Current Career Opportunities:</strong>
-          {% for job in collections.listedJobs %}
+          {% for job in collections.activeJobs %}
             <br>
             <a href="{{ job.url }}">{{ job.data.title | escape }}</a>
           {% endfor %}

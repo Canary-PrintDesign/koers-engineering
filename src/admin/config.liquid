@@ -141,7 +141,14 @@ collections:
     identifier_field: title
     fields:
       - { name: title, label: Job title, widget: string }
-      - { name: listed, label: List on Careers, widget: boolean, default: true, hint: Turn off to remove the link from Careers while keeping the posting URL available. }
+      - name: status
+        label: Status
+        widget: select
+        default: active
+        options:
+          - { label: Active, value: active }
+          - { label: Inactive, value: inactive }
+        hint: Active postings appear on Careers. Inactive postings keep their direct URL.
       - { name: hero_heading, label: Main heading, widget: string, default: Join the team!, required: false }
       - { name: heading, label: Posting heading, widget: string, required: false, hint: Leave blank to use the job title. }
       - { name: intro, label: Introduction, widget: markdown, required: false }

@@ -8,7 +8,7 @@
 
 ## Creating a job posting or standalone page
 
-- In **Job Postings**, select **New**, enter the job title and posting details, and select **Save**. Leave **List on Careers** on to show a link on the Careers page. To close a listing, turn it off and save. The posting will remain available through its direct URL.
+- In **Job Postings**, select **New**, enter the job title and posting details, and select **Save**. Set **Status** to **Active** to show the posting on Careers. To remove it from the list, set **Status** to **Inactive** and save. The posting will remain available through its direct URL.
 - In **Site Pages**, select **New**, add a title and content, and select **Save**. The new page lives under `/pages/`. Copy its URL from the CMS preview link after the build, or add a link to it in another editable page.
 
 ## Correcting or restoring an edit

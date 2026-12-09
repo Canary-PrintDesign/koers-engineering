@@ -1,6 +1,6 @@
 ---
 title: Project Engineer
-listed: true
+status: active
 hero_heading: Join the team!
 heading: 'Wanted: Project Engineer'
 intro: |-
