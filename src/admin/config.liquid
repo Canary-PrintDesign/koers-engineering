@@ -158,19 +158,4 @@ collections:
       - { name: heading, label: Posting heading, widget: string, required: false, hint: Leave blank to use the job title. }
       - { name: intro, label: Introduction, widget: markdown, required: false }
       - { name: body, label: Job details and application instructions, widget: markdown }
-  - name: site-pages
-    label: Site Pages
-    label_singular: Site Page
-    folder: src/_site-pages
-    create: true
-    delete: false
-    duplicate: false
-    format: yaml-frontmatter
-    extension: md
-    slug: '{{slug}}'
-    preview_path: 'pages/{{slug}}/'
-    identifier_field: title
-    fields:
-      - { name: title, label: Page title, widget: string }
-      - { name: body, label: Page content, widget: markdown }
 {% endraw %}

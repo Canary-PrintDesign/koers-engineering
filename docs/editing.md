@@ -6,10 +6,9 @@
 4. For a basic page edit, open **Pages**, then choose **About**, **Contact**, or **Careers**. Contact details also appear in the site footer.
 5. Select **Save** to publish, then open the public page after the site rebuilds. For a new project, visit **Projects** and select its category to check that it appears.
 
-## Creating a job posting or standalone page
+## Creating a job posting
 
 - In **Job Postings**, select **New**, enter the job title and posting details, and select **Save**. Set **Status** to **Active** to show the posting on Careers. To remove it from the list, set **Status** to **Inactive** and save. The posting will remain available through its direct URL.
-- In **Site Pages**, select **New**, add a title and content, and select **Save**. The new page lives under `/pages/`. Copy its URL from the CMS preview link after the build, or add a link to it in another editable page.
 
 ## Correcting or restoring an edit
 
