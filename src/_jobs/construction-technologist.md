@@ -1,6 +1,6 @@
 ---
 title: Construction Technologist
-status: inactive
+status: active
 hero_heading: Join the team!
 heading: 'Wanted: Field Technologist'
 intro: Koers & Associates Engineering Ltd. is looking to add technical depth to our company to support our expanding workload on Vancouver Island. We are currently seeking a Construction Technologist with a strong background in municipal infrastructure. Experience with inspection and survey layout would also be considered an asset.
